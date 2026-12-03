@@ -1,0 +1,37 @@
+name: Pobierz bazę odcinków z Wikipedii
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-wikipedia:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Konfiguracja Pythona
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalacja zależności
+        run: pip install -r requirements.txt
+
+      - name: Pobierz i wyczyść listę odcinków z Wikipedii
+        run: python scripts/scrape_wiki.py
+
+      - name: Zapisz zaktualizowany plik episodes.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add episodes.json
+          if git diff --staged --quiet; then
+            echo "Brak zmian w episodes.json"
+          else
+            git commit -m "Aktualizacja bazy odcinków z Wikipedii"
+            git push
+          fi
