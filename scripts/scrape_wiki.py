@@ -126,7 +126,10 @@ def detect_season_from_heading(heading_text: str, current_season: tuple[int, str
     clean = re.sub(r"\[edytuj.*?\]", "", heading_text, flags=re.IGNORECASE).strip()
     low = clean.lower()
 
-    if "specjaln" in low or "pilota" in low or "dodatkow" in low:
+    if "pilota" in low:
+        return (1, "Sezon 1")
+
+    if "specjaln" in low or "dodatkow" in low:
         return (0, clean if len(clean) <= 40 else "Odcinki specjalne")
 
     m = re.search(r"(?:seria|sezon)\s+(\d+)", low)
