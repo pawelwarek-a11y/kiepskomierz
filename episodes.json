@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "isPlaceholder": true,
+    "source": "placeholder — uruchom akcję 'Pobierz bazę odcinków z Wikipedii' w GitHub Actions",
+    "wikiUpdatedAt": null,
+    "youtubeSyncedAt": null,
+    "totalEpisodes": 3,
+    "youtubeAvailableCount": 0
+  },
+  "episodes": [
+    {
+      "id": "1",
+      "number": 1,
+      "numberLabel": "1",
+      "season": 1,
+      "seasonLabel": "Sezon 1",
+      "title": "Umarł odbiornik, niech żyje odbiornik!",
+      "airDate": "1999-03-16",
+      "description": "Przykładowy rekord startowy. Uruchom GitHub Action 'Pobierz bazę odcinków z Wikipedii', aby automatycznie pobrać komplet ~589 oficjalnych odcinków 1:1 z Wikipedii.",
+      "youtube": {
+        "available": false,
+        "videoId": null,
+        "url": null,
+        "videoTitle": null,
+        "publishedAt": null
+      }
+    },
+    {
+      "id": "2",
+      "number": 2,
+      "numberLabel": "2",
+      "season": 1,
+      "seasonLabel": "Sezon 1",
+      "title": "Wiara czyni cuda",
+      "airDate": "1999-03-23",
+      "description": "Przykładowy rekord startowy — po uruchomieniu skryptu Wikipedii opisy i daty zostaną pobrane automatycznie.",
+      "youtube": {
+        "available": false,
+        "videoId": null,
+        "url": null,
+        "videoTitle": null,
+        "publishedAt": null
+      }
+    },
+    {
+      "id": "3",
+      "number": 3,
+      "numberLabel": "3",
+      "season": 1,
+      "seasonLabel": "Sezon 1",
+      "title": "Kiepskie życie",
+      "airDate": "1999-03-30",
+      "description": "Przykładowy rekord startowy — po uruchomieniu skryptu Wikipedii opisy i daty zostaną pobrane automatycznie.",
+      "youtube": {
+        "available": false,
+        "videoId": null,
+        "url": null,
+        "videoTitle": null,
+        "publishedAt": null
+      }
+    }
+  ]
+}

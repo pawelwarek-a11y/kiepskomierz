@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Kiepskomierz — Świat według Kiepskich</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #1c2842;
+      --border: #273654;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-hover: #fbbf24;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --yt: #ef4444;
+      --yt-soft: rgba(239, 68, 68, 0.16);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.15);
+      --radius: 14px;
+      --nav-h: 66px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.45;
+      min-height: 100dvh;
+    }
+
+    body {
+      padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 16px);
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+    }
+    .topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .brand small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .status-pill {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .status-pill.online { color: var(--green); border-color: rgba(34,197,94,0.35); }
+    .status-pill.offline { color: var(--accent); border-color: rgba(245,158,11,0.35); }
+
+    /* Progress bar */
+    .progress-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 12px;
+    }
+    .progress-stats {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.78rem;
+      margin-bottom: 6px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .progress-stats strong { color: var(--accent); }
+    .progress-track {
+      height: 7px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #d97706, #fbbf24);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* Main container */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px 16px;
+    }
+
+    .banner-warn {
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a;
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      font-size: 0.85rem;
+      margin-bottom: 14px;
+    }
+    .banner-warn strong { color: #fbbf24; }
+
+    /* Views */
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* Controls */
+    .search-box {
+      position: relative;
+      margin-bottom: 10px;
+    }
+    .search-box input {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 12px 40px 12px 14px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .search-box input:focus {
+      border-color: var(--accent);
+    }
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 1.15rem;
+      padding: 6px 10px;
+      cursor: pointer;
+      display: none;
+    }
+    .search-clear.visible { display: block; }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    select {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 10px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      outline: none;
+    }
+    select:focus { border-color: var(--accent); }
+
+    .chips {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-hover);
+    }
+    .chip.yt-chip.active {
+      background: var(--yt-soft);
+      border-color: var(--yt);
+      color: #fca5a5;
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    /* Episode cards */
+    .ep-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .ep-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.1s;
+    }
+    .ep-card:active { transform: scale(0.99); }
+    .ep-card.rated { border-left: 3px solid var(--accent); }
+    .ep-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .ep-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 5px;
+      align-items: center;
+    }
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+    .badge.yt {
+      background: var(--yt-soft);
+      color: #fca5a5;
+    }
+    .ep-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin: 0 0 4px;
+      color: var(--text);
+    }
+    .ep-desc {
+      margin: 0;
+      font-size: 0.83rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .ep-quote-preview {
+      margin-top: 8px;
+      padding: 6px 10px;
+      border-left: 2px solid var(--accent);
+      background: rgba(245, 158, 11, 0.06);
+      font-size: 0.8rem;
+      font-style: italic;
+      color: #fde68a;
+      border-radius: 0 8px 8px 0;
+    }
+    .score-box {
+      min-width: 64px;
+      text-align: center;
+      padding: 6px 8px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .score-box.has-score {
+      background: var(--accent-soft);
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+    .score-val {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--accent-hover);
+      font-variant-numeric: tabular-nums;
+    }
+    .score-box:not(.has-score) .score-val {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .score-lbl {
+      display: block;
+      font-size: 0.65rem;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .load-more-btn {
+      width: 100%;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    /* Cards & sections for Ranking / Quotes / Tools */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .panel h2 {
+      margin: 0 0 12px;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .stat-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .stat-tile .num {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent-hover);
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-tile .lbl {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .season-bar-row {
+      display: grid;
+      grid-template-columns: 74px 1fr 48px;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 0.82rem;
+    }
+    .season-bar-track {
+      height: 10px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .season-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #d97706, #fbbf24);
+      border-radius: 999px;
+    }
+    .season-bar-val {
+      text-align: right;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent-hover);
+    }
+
+    .rank-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+    }
+    .rank-row:last-child { border-bottom: none; }
+    .rank-pos {
+      width: 28px;
+      font-weight: 800;
+      color: var(--muted);
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .rank-pos.top3 { color: var(--accent-hover); }
+    .rank-info { flex: 1; min-width: 0; }
+    .rank-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .rank-sub { font-size: 0.75rem; color: var(--muted); }
+    .rank-score {
+      font-weight: 800;
+      color: var(--accent-hover);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 15px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0b1120;
+    }
+    .btn-yt {
+      background: var(--yt-soft);
+      border-color: rgba(239, 68, 68, 0.5);
+      color: #fca5a5;
+    }
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.12);
+      border-color: rgba(239, 68, 68, 0.4);
+      color: #fca5a5;
+    }
+    .btn-full { width: 100%; }
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn-row > * { flex: 1; }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 35;
+      background: rgba(19, 28, 49, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .bottom-nav-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      height: var(--nav-h);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .nav-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .nav-btn span.ico { font-size: 1.25rem; line-height: 1; }
+    .nav-btn.active { color: var(--accent-hover); }
+
+    /* Modal (Bottom Sheet on mobile) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(2, 6, 23, 0.78);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 680px;
+      max-height: 92dvh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px 20px 0 0;
+      padding: 18px 16px calc(20px + env(safe-area-inset-bottom));
+    }
+    @media (min-width: 680px) {
+      .modal-backdrop { align-items: center; padding: 16px; }
+      .modal { border-radius: 20px; }
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .modal-close {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .modal-desc {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      margin: 10px 0 14px;
+    }
+
+    /* Precision rating editor */
+    .rating-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    .rating-input-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .rating-number-input {
+      width: 116px;
+      text-align: center;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--accent-hover);
+      background: var(--surface);
+      border: 2px solid var(--accent);
+      border-radius: 12px;
+      padding: 8px 6px;
+      font-variant-numeric: tabular-nums;
+      outline: none;
+    }
+    .step-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      min-width: 48px;
+    }
+    .step-btn:active { background: var(--accent-soft); border-color: var(--accent); }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      height: 28px;
+      margin: 4px 0 10px;
+    }
+    .presets {
+      display: flex;
+      gap: 6px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .preset-btn {
+      flex: 1;
+      min-width: 46px;
+      padding: 6px 4px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    label.field-lbl {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    textarea {
+      width: 100%;
+      min-height: 82px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--text);
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      resize: vertical;
+      margin-bottom: 12px;
+      outline: none;
+    }
+    textarea:focus { border-color: var(--accent); }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 14px);
+      transform: translateX(-50%) translateY(20px);
+      background: #1e293b;
+      border: 1px solid var(--accent);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s;
+      z-index: 60;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <img src="./icon.svg" alt="Kiepskomierz" />
+          <div>
+            <h1>Kiepskomierz</h1>
+            <small>Świat według Kiepskich • Baza Wikipedii</small>
+          </div>
+        </div>
+        <span id="netStatus" class="status-pill">Ładowanie...</span>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-stats">
+          <span>Oceniono: <strong id="hdrRated">0 / 0</strong> (<span id="hdrPct">0%</span>)</span>
+          <span>Średnia: <strong id="hdrAvg">—</strong></span>
+        </div>
+        <div class="progress-track">
+          <div id="hdrBar" class="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div id="placeholderBanner" class="banner-warn" style="display:none;">
+      <strong>Tryb startowy:</strong> Plik <code>episodes.json</code> zawiera teraz 3 przykładowe odcinki.
+      Uruchom na GitHubie zakładkę <strong>Actions → Pobierz bazę odcinków z Wikipedii → Run workflow</strong>,
+      a potem odśwież aplikację — zaciągnie się pełne ~589 odcinków 1:1 z Wikipedii.
+    </div>
+
+    <!-- WIDOK 1: LISTA ODCINKÓW -->
+    <section id="view-episodes" class="view active">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="Szukaj po tytule, numerze, opisie lub cytacie..." autocomplete="off" />
+        <button id="searchClear" class="search-clear" aria-label="Wyczyść">✕</button>
+      </div>
+
+      <div class="filters-grid">
+        <select id="seasonFilter" aria-label="Sezon">
+          <option value="all">Wszystkie sezony</option>
+        </select>
+        <select id="sortSelect" aria-label="Sortowanie">
+          <option value="num-asc">Numer rosnąco</option>
+          <option value="num-desc">Numer malejąco</option>
+          <option value="score-desc">Najwyżej ocenione</option>
+          <option value="score-asc">Najniżej ocenione</option>
+          <option value="recent">Ostatnio ocenione</option>
+        </select>
+      </div>
+
+      <div class="chips">
+        <button class="chip active" data-rated-filter="all">Wszystkie</button>
+        <button class="chip" data-rated-filter="rated">Ocenione</button>
+        <button class="chip" data-rated-filter="unrated">Nieocenione</button>
+        <button class="chip yt-chip" id="ytChip" data-yt-filter="all">▶ YT Polsat: Wszystkie</button>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCount">Ładowanie odcinków...</span>
+        <span id="ytCountMeta"></span>
+      </div>
+
+      <div id="episodesList" class="ep-list"></div>
+      <button id="loadMoreBtn" class="load-more-btn" style="display:none;">Pokaż kolejne odcinki</button>
+    </section>
+
+    <!-- WIDOK 2: RANKING I STATYSTYKI -->
+    <section id="view-ranking" class="view">
+      <div class="stat-grid">
+        <div class="stat-tile">
+          <div class="num" id="stRated">0</div>
+          <div class="lbl">Ocenionych</div>
+        </div>
+        <div class="stat-tile">
+          <div class="num" id="stAvg">—</div>
+          <div class="lbl">Średnia ogólna</div>
+        </div>
+        <div class="stat-tile">
+          <div class="num" id="stYt">0</div>
+          <div class="lbl">Na YT Polsat</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>🏆 Top ocenionych odcinków</h2>
+        <div id="topEpisodesBox"></div>
+      </div>
+
+      <div class="panel">
+        <h2>📊 Średnia ocena sezonów</h2>
+        <div id="seasonStatsBox"></div>
+      </div>
+    </section>
+
+    <!-- WIDOK 3: ULUBIONE CYTATY -->
+    <section id="view-quotes" class="view">
+      <div class="panel">
+        <h2>💬 Złote myśli z Kiepskich <span id="quotesCount" style="font-size:0.8rem;color:var(--muted);"></span></h2>
+        <div id="quotesList"></div>
+      </div>
+    </section>
+
+    <!-- WIDOK 4: NARZĘDZIA / LOSOWANIE / BACKUP -->
+    <section id="view-tools" class="view">
+      <div class="panel">
+        <h2>🎲 Co dziś obejrzeć?</h2>
+        <div class="filters-grid" style="margin-bottom:10px;">
+          <select id="randPool">
+            <option value="unrated">Tylko nieocenione</option>
+            <option value="all">Dowolny odcinek</option>
+            <option value="classics">Klasyki (ocena ≥ 8,00)</option>
+          </select>
+          <select id="randYt">
+            <option value="any">YouTube: obojętnie</option>
+            <option value="yt">Tylko dostępne na YT Polsat</option>
+          </select>
+        </div>
+        <button id="randomBtn" class="btn btn-primary btn-full">Losuj odcinek</button>
+        <div id="randomResult" style="margin-top:12px;"></div>
+      </div>
+
+      <div class="panel">
+        <h2>💾 Kopia zapasowa (pamięć telefonu)</h2>
+        <p style="margin:0 0 12px;font-size:0.84rem;color:var(--muted);">
+          Wszystkie oceny i cytaty zapisują się lokalnie w pamięci telefonu. Warto raz na jakiś czas pobrać plik kopii zapasowej JSON.
+        </p>
+        <div class="btn-row" style="margin-bottom:10px;">
+          <button id="exportBtn" class="btn btn-primary">Eksportuj JSON</button>
+          <label class="btn" style="cursor:pointer;">
+            Importuj JSON
+            <input id="importInput" type="file" accept="application/json,.json" hidden />
+          </label>
+        </div>
+        <button id="clearRatingsBtn" class="btn btn-danger btn-full">Wyczyść wszystkie moje oceny</button>
+      </div>
+
+      <div class="panel">
+        <h2>🔄 Status bazy i synchronizacji</h2>
+        <div id="syncInfo" style="font-size:0.84rem;color:var(--muted);margin-bottom:12px;"></div>
+        <button id="refreshDbBtn" class="btn btn-full">Odśwież bazę odcinków z sieci</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- DOLNA NAWIGACJA -->
+  <nav class="bottom-nav">
+    <div class="bottom-nav-inner">
+      <button class="nav-btn active" data-view="episodes">
+        <span class="ico">📺</span><span>Odcinki</span>
+      </button>
+      <button class="nav-btn" data-view="ranking">
+        <span class="ico">🏆</span><span>Ranking</span>
+      </button>
+      <button class="nav-btn" data-view="quotes">
+        <span class="ico">💬</span><span>Cytaty</span>
+      </button>
+      <button class="nav-btn" data-view="tools">
+        <span class="ico">🎲</span><span>Narzędzia</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MODAL OCENIANIA ODCINKA -->
+  <div id="epModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <div id="mBadges" class="ep-badges"></div>
+          <h2 id="mTitle" style="margin:0;font-size:1.15rem;"></h2>
+          <div id="mAirDate" style="font-size:0.78rem;color:var(--muted);margin-top:2px;"></div>
+        </div>
+        <button id="mClose" class="modal-close" aria-label="Zamknij">✕</button>
+      </div>
+
+      <div id="mDesc" class="modal-desc"></div>
+
+      <div id="mYtBox" style="margin-bottom:14px;"></div>
+
+      <div class="rating-box">
+        <label class="field-lbl" for="mScoreInput" style="text-align:center;">Twoja ocena (1,00 – 10,00)</label>
+        <div class="rating-input-row">
+          <button class="step-btn" data-step="-0.10">-0,10</button>
+          <button class="step-btn" data-step="-0.01">-0,01</button>
+          <input id="mScoreInput" class="rating-number-input" type="text" inputmode="decimal" value="7,50" />
+          <button class="step-btn" data-step="0.01">+0,01</button>
+          <button class="step-btn" data-step="0.10">+0,10</button>
+        </div>
+        <input id="mScoreSlider" type="range" min="1" max="10" step="0.01" value="7.50" />
+        <div class="presets">
+          <button class="preset-btn" data-preset="4">4,00</button>
+          <button class="preset-btn" data-preset="6">6,00</button>
+          <button class="preset-btn" data-preset="7.5">7,50</button>
+          <button class="preset-btn" data-preset="8.5">8,50</button>
+          <button class="preset-btn" data-preset="9.5">9,50</button>
+          <button class="preset-btn" data-preset="10">10,00</button>
+        </div>
+      </div>
+
+      <label class="field-lbl" for="mQuote">Ulubiony cytat z odcinka</label>
+      <textarea id="mQuote" placeholder="Np. W tym kraju nie ma pracy dla ludzi z moim wykształceniem..."></textarea>
+
+      <div class="btn-row">
+        <button id="mDeleteRating" class="btn btn-danger" style="flex:0.65;">Usuń ocenę</button>
+        <button id="mSave" class="btn btn-primary" style="flex:1.35;">Zapisz ocenę</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const STORAGE_KEY = 'kiepskomierz_ratings_v1';
+    const PAGE_SIZE = 40;
+
+    let dbMeta = {};
+    let episodes = [];
+    let ratings = loadRatings(); // { [epId]: { score: 7.55, quote: "...", updatedAt: "..." } }
+
+    let filteredEpisodes = [];
+    let visibleLimit = PAGE_SIZE;
+    let activeEpisodeId = null;
+
+    const state = {
+      search: '',
+      season: 'all',
+      sort: 'num-asc',
+      ratedFilter: 'all', // all | rated | unrated
+      ytFilter: 'all'     // all | available | unavailable
+    };
+
+    // Helpers
+    function formatPL(num) {
+      if (num === null || num === undefined || Number.isNaN(num)) return '—';
+      return Number(num).toFixed(2).replace('.', ',');
+    }
+
+    function parseScore(str) {
+      if (typeof str === 'number') return clampScore(str);
+      const clean = String(str).trim().replace(',', '.').replace(/[^0-9.]/g, '');
+      const val = parseFloat(clean);
+      if (Number.isNaN(val)) return null;
+      return clampScore(val);
+    }
+
+    function clampScore(v) {
+      const clamped = Math.min(10, Math.max(1, v));
+      return Math.round(clamped * 100) / 100;
+    }
+
+    function normSearch(str) {
+      return String(str || '')
+        .toLowerCase()
+        .replace(/ł/g, 'l')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => t.classList.remove('show'), 2400);
+    }
+
+    function loadRatings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function saveRatings() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(ratings));
+    }
+
+    function updateNetworkPill() {
+      const pill = document.getElementById('netStatus');
+      if (navigator.onLine) {
+        pill.textContent = '● Online';
+        pill.className = 'status-pill online';
+      } else {
+        pill.textContent = '● Offline';
+        pill.className = 'status-pill offline';
+      }
+    }
+
+    // Data loading
+    async function loadDatabase(forceReload = false) {
+      try {
+        const url = forceReload ? `./episodes.json?t=${Date.now()}` : './episodes.json';
+        const res = await fetch(url, { cache: forceReload ? 'no-store' : 'default' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        dbMeta = data.meta || {};
+        episodes = (data.episodes || []).map((ep) => ({
+          ...ep,
+          _searchBlob: normSearch(
+            `${ep.numberLabel || ''} ${ep.title || ''} ${ep.description || ''} ${ep.seasonLabel || ''}`
+          )
+        }));
+
+        document.getElementById('placeholderBanner').style.display =
+          dbMeta.isPlaceholder ? 'block' : 'none';
+
+        populateSeasonFilter();
+        updateHeaderStats();
+        applyFilters();
+        renderSyncInfo();
+        if (forceReload) showToast('Baza odcinków zaktualizowana!');
+      } catch (err) {
+        document.getElementById('episodesList').innerHTML =
+          `<div class="empty-state">Nie udało się wczytać pliku <code>episodes.json</code> (${escapeHtml(err.message)}).</div>`;
+      }
+    }
+
+    function populateSeasonFilter() {
+      const sel = document.getElementById('seasonFilter');
+      const prev = sel.value;
+      const seasonMap = new Map();
+      for (const ep of episodes) {
+        if (!seasonMap.has(ep.season)) seasonMap.set(ep.season, ep.seasonLabel || `Sezon ${ep.season}`);
+      }
+      const sortedSeasons = [...seasonMap.entries()].sort((a, b) => {
+        if (a[0] === 0) return 1;
+        if (b[0] === 0) return -1;
+        return a[0] - b[0];
+      });
+
+      sel.innerHTML = '<option value="all">Wszystkie sezony</option>';
+      for (const [sNum, sLbl] of sortedSeasons) {
+        const opt = document.createElement('option');
+        opt.value = String(sNum);
+        opt.textContent = sLbl;
+        sel.appendChild(opt);
+      }
+      if ([...sel.options].some((o) => o.value === prev)) sel.value = prev;
+    }
+
+    function updateHeaderStats() {
+      const total = episodes.length;
+      let ratedCount = 0;
+      let sum = 0;
+      let ytCount = 0;
+
+      for (const ep of episodes) {
+        if (ep.youtube && ep.youtube.available) ytCount++;
+        const r = ratings[ep.id];
+        if (r && typeof r.score === 'number') {
+          ratedCount++;
+          sum += r.score;
+        }
+      }
+
+      const pct = total ? Math.round((ratedCount / total) * 1000) / 10 : 0;
+      const avg = ratedCount ? sum / ratedCount : null;
+
+      document.getElementById('hdrRated').textContent = `${ratedCount} / ${total}`;
+      document.getElementById('hdrPct').textContent = `${String(pct).replace('.', ',')}%`;
+      document.getElementById('hdrAvg').textContent = avg !== null ? formatPL(avg) : '—';
+      document.getElementById('hdrBar').style.width = `${pct}%`;
+
+      document.getElementById('stRated').textContent = ratedCount;
+      document.getElementById('stAvg').textContent = avg !== null ? formatPL(avg) : '—';
+      document.getElementById('stYt').textContent = ytCount;
+      document.getElementById('ytCountMeta').textContent = `YT Polsat: ${ytCount}`;
+    }
+
+    function applyFilters(resetLimit = true) {
+      if (resetLimit) visibleLimit = PAGE_SIZE;
+      const q = normSearch(state.search);
+
+      filteredEpisodes = episodes.filter((ep) => {
+        if (state.season !== 'all' && String(ep.season) !== state.season) return false;
+
+        const r = ratings[ep.id];
+        const isRated = Boolean(r && typeof r.score === 'number');
+        if (state.ratedFilter === 'rated' && !isRated) return false;
+        if (state.ratedFilter === 'unrated' && isRated) return false;
+
+        const onYt = Boolean(ep.youtube && ep.youtube.available);
+        if (state.ytFilter === 'available' && !onYt) return false;
+        if (state.ytFilter === 'unavailable' && onYt) return false;
+
+        if (q) {
+          const quoteNorm = r && r.quote ? normSearch(r.quote) : '';
+          if (!ep._searchBlob.includes(q) && !quoteNorm.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filteredEpisodes.sort((a, b) => {
+        const ra = ratings[a.id];
+        const rb = ratings[b.id];
+        const na = a.number ?? 99999;
+        const nb = b.number ?? 99999;
+
+        if (state.sort === 'num-asc') return na - nb || a.id.localeCompare(b.id);
+        if (state.sort === 'num-desc') return nb - na || b.id.localeCompare(a.id);
+        if (state.sort === 'score-desc') {
+          const sa = ra ? ra.score : -1;
+          const sb = rb ? rb.score : -1;
+          return sb - sa || na - nb;
+        }
+        if (state.sort === 'score-asc') {
+          const sa = ra ? ra.score : 999;
+          const sb = rb ? rb.score : 999;
+          return sa - sb || na - nb;
+        }
+        if (state.sort === 'recent') {
+          const ta = ra && ra.updatedAt ? ra.updatedAt : '';
+          const tb = rb && rb.updatedAt ? rb.updatedAt : '';
+          return tb.localeCompare(ta) || na - nb;
+        }
+        return 0;
+      });
+
+      renderEpisodesList();
+    }
+
+    function renderEpisodesList() {
+      const container = document.getElementById('episodesList');
+      const countEl = document.getElementById('resultsCount');
+      const loadMoreBtn = document.getElementById('loadMoreBtn');
+
+      countEl.textContent = `Znaleziono: ${filteredEpisodes.length} odc.`;
+
+      if (!filteredEpisodes.length) {
+        container.innerHTML = '<div class="empty-state">Brak odcinków spełniających wybrane filtry.</div>';
+        loadMoreBtn.style.display = 'none';
+        return;
+      }
+
+      const slice = filteredEpisodes.slice(0, visibleLimit);
+      container.innerHTML = slice.map((ep) => {
+        const r = ratings[ep.id];
+        const hasScore = Boolean(r && typeof r.score === 'number');
+        const onYt = Boolean(ep.youtube && ep.youtube.available);
+        const quoteHtml = r && r.quote
+          ? `<div class="ep-quote-preview">„${escapeHtml(r.quote)}”</div>`
+          : '';
+
+        return `
+          <article class="ep-card ${hasScore ? 'rated' : ''}" data-ep-id="${escapeHtml(ep.id)}">
+            <div class="ep-head">
+              <div style="flex:1;min-width:0;">
+                <div class="ep-badges">
+                  <span class="badge">Odc. ${escapeHtml(ep.numberLabel || ep.id)}</span>
+                  <span class="badge">${escapeHtml(ep.seasonLabel || '')}</span>
+                  ${onYt ? '<span class="badge yt">▶ YT Polsat</span>' : ''}
+                </div>
+                <h3 class="ep-title">${escapeHtml(ep.title)}</h3>
+                <p class="ep-desc">${escapeHtml(ep.description || 'Brak opisu na Wikipedii.')}</p>
+              </div>
+              <div class="score-box ${hasScore ? 'has-score' : ''}">
+                <span class="score-val">${hasScore ? formatPL(r.score) : 'Oceń'}</span>
+                <span class="score-lbl">${hasScore ? '/ 10' : 'brak'}</span>
+              </div>
+            </div>
+            ${quoteHtml}
+          </article>
+        `;
+      }).join('');
+
+      if (filteredEpisodes.length > visibleLimit) {
+        const remaining = filteredEpisodes.length - visibleLimit;
+        loadMoreBtn.textContent = `Pokaż kolejne (zostało ${remaining})`;
+        loadMoreBtn.style.display = 'block';
+      } else {
+        loadMoreBtn.style.display = 'none';
+      }
+    }
+
+    // Ranking & Season Stats
+    function renderRankingView() {
+      const ratedEps = episodes
+        .filter((ep) => ratings[ep.id] && typeof ratings[ep.id].score === 'number')
+        .sort((a, b) => ratings[b.id].score - ratings[a.id].score);
+
+      const topBox = document.getElementById('topEpisodesBox');
+      if (!ratedEps.length) {
+        topBox.innerHTML = '<div class="empty-state">Oceń pierwszy odcinek, aby zobaczyć ranking!</div>';
+      } else {
+        topBox.innerHTML = ratedEps.slice(0, 30).map((ep, idx) => `
+          <div class="rank-row" data-ep-id="${escapeHtml(ep.id)}">
+            <div class="rank-pos ${idx < 3 ? 'top3' : ''}">#${idx + 1}</div>
+            <div class="rank-info">
+              <div class="rank-title">${escapeHtml(ep.title)}</div>
+              <div class="rank-sub">Odc. ${escapeHtml(ep.numberLabel || ep.id)} • ${escapeHtml(ep.seasonLabel || '')}</div>
+            </div>
+            <div class="rank-score">${formatPL(ratings[ep.id].score)}</div>
+          </div>
+        `).join('');
+      }
+
+      // Season averages
+      const bySeason = new Map();
+      for (const ep of episodes) {
+        const r = ratings[ep.id];
+        if (!r || typeof r.score !== 'number') continue;
+        const key = ep.season;
+        if (!bySeason.has(key)) {
+          bySeason.set(key, { label: ep.seasonLabel || `Sezon ${key}`, sum: 0, count: 0 });
+        }
+        const entry = bySeason.get(key);
+        entry.sum += r.score;
+        entry.count += 1;
+      }
+
+      const seasonBox = document.getElementById('seasonStatsBox');
+      if (!bySeason.size) {
+        seasonBox.innerHTML = '<div class="empty-state">Brak ocenionych sezonów.</div>';
+      } else {
+        const rows = [...bySeason.entries()].sort((a, b) => {
+          if (a[0] === 0) return 1;
+          if (b[0] === 0) return -1;
+          return a[0] - b[0];
+        });
+        seasonBox.innerHTML = rows.map(([, info]) => {
+          const avg = info.sum / info.count;
+          const widthPct = Math.min(100, Math.max(5, (avg / 10) * 100));
+          return `
+            <div class="season-bar-row">
+              <div title="${info.count} ocenionych">${escapeHtml(info.label)}</div>
+              <div class="season-bar-track">
+                <div class="season-bar-fill" style="width:${widthPct}%"></div>
+              </div>
+              <div class="season-bar-val">${formatPL(avg)}</div>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    // Quotes View
+    function renderQuotesView() {
+      const withQuotes = episodes
+        .filter((ep) => ratings[ep.id] && ratings[ep.id].quote && ratings[ep.id].quote.trim())
+        .sort((a, b) => (ratings[b.id].updatedAt || '').localeCompare(ratings[a.id].updatedAt || ''));
+
+      document.getElementById('quotesCount').textContent = `(${withQuotes.length})`;
+      const box = document.getElementById('quotesList');
+      if (!withQuotes.length) {
+        box.innerHTML = '<div class="empty-state">Nie masz jeszcze zapisanych cytatów. Dodaj je podczas oceniania odcinka!</div>';
+        return;
+      }
+      box.innerHTML = withQuotes.map((ep) => {
+        const r = ratings[ep.id];
+        return `
+          <div class="rank-row" data-ep-id="${escapeHtml(ep.id)}" style="align-items:flex-start;">
+            <div class="rank-info">
+              <div style="font-style:italic;color:#fde68a;margin-bottom:4px;">„${escapeHtml(r.quote)}”</div>
+              <div class="rank-sub">Odc. ${escapeHtml(ep.numberLabel || ep.id)}: ${escapeHtml(ep.title)} (${escapeHtml(ep.seasonLabel || '')})</div>
+            </div>
+            <div class="rank-score">${typeof r.score === 'number' ? formatPL(r.score) : '—'}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderSyncInfo() {
+      const fmtDate = (iso) => {
+        if (!iso) return 'jeszcze nie uruchamiano';
+        try {
+          return new Date(iso).toLocaleString('pl-PL');
+        } catch {
+          return iso;
+        }
+      };
+      document.getElementById('syncInfo').innerHTML = `
+        <div><strong>Łącznie odcinków w bazie:</strong> ${episodes.length}</div>
+        <div><strong>Aktualizacja z Wikipedii:</strong> ${escapeHtml(fmtDate(dbMeta.wikiUpdatedAt))}</div>
+        <div><strong>Synchronizacja YT Polsat:</strong> ${escapeHtml(fmtDate(dbMeta.youtubeSyncedAt))}</div>
+        <div><strong>Pełne odcinki na YT Polsat:</strong> ${dbMeta.youtubeAvailableCount ?? 0}</div>
+      `;
+    }
+
+    // Modal Logic
+    function openEpisodeModal(epId) {
+      const ep = episodes.find((e) => e.id === epId);
+      if (!ep) return;
+      activeEpisodeId = ep.id;
+      const existing = ratings[ep.id];
+
+      const onYt = Boolean(ep.youtube && ep.youtube.available && ep.youtube.url);
+      document.getElementById('mBadges').innerHTML = `
+        <span class="badge">Odc. ${escapeHtml(ep.numberLabel || ep.id)}</span>
+        <span class="badge">${escapeHtml(ep.seasonLabel || '')}</span>
+        ${onYt ? '<span class="badge yt">▶ Dostępny na YT Polsat</span>' : ''}
+      `;
+      document.getElementById('mTitle').textContent = ep.title;
+      document.getElementById('mAirDate').textContent = ep.airDate ? `Premiera: ${ep.airDate}` : '';
+      document.getElementById('mDesc').textContent = ep.description || 'Brak opisu tego odcinka na Wikipedii.';
+
+      const ytBox = document.getElementById('mYtBox');
+      if (onYt) {
+        ytBox.innerHTML = `<a href="${escapeHtml(ep.youtube.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-yt btn-full">▶ Oglądaj odcinek na YouTube Polsat</a>`;
+      } else {
+        ytBox.innerHTML = '';
+      }
+
+      const initialScore = existing && typeof existing.score === 'number' ? existing.score : 7.50;
+      setModalScore(initialScore);
+      document.getElementById('mQuote').value = existing && existing.quote ? existing.quote : '';
+      document.getElementById('mDeleteRating').style.display = existing ? 'inline-flex' : 'none';
+
+      document.getElementById('epModalBackdrop').classList.add('open');
+    }
+
+    function closeEpisodeModal() {
+      document.getElementById('epModalBackdrop').classList.remove('open');
+      activeEpisodeId = null;
+    }
+
+    function setModalScore(val) {
+      const clamped = clampScore(val);
+      document.getElementById('mScoreInput').value = formatPL(clamped);
+      document.getElementById('mScoreSlider').value = clamped.toFixed(2);
+    }
+
+    // Event wiring
+    document.getElementById('episodesList').addEventListener('click', (e) => {
+      const card = e.target.closest('[data-ep-id]');
+      if (card) openEpisodeModal(card.dataset.epId);
+    });
+    document.getElementById('topEpisodesBox').addEventListener('click', (e) => {
+      const row = e.target.closest('[data-ep-id]');
+      if (row) openEpisodeModal(row.dataset.epId);
+    });
+    document.getElementById('quotesList').addEventListener('click', (e) => {
+      const row = e.target.closest('[data-ep-id]');
+      if (row) openEpisodeModal(row.dataset.epId);
+    });
+
+    document.getElementById('mClose').addEventListener('click', closeEpisodeModal);
+    document.getElementById('epModalBackdrop').addEventListener('click', (e) => {
+      if (e.target.id === 'epModalBackdrop') closeEpisodeModal();
+    });
+
+    document.getElementById('mScoreSlider').addEventListener('input', (e) => {
+      setModalScore(parseFloat(e.target.value));
+    });
+    document.getElementById('mScoreInput').addEventListener('blur', (e) => {
+      const parsed = parseScore(e.target.value);
+      setModalScore(parsed !== null ? parsed : 7.5);
+    });
+    document.querySelectorAll('.step-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cur = parseScore(document.getElementById('mScoreInput').value) ?? 7.5;
+        setModalScore(cur + parseFloat(btn.dataset.step));
+      });
+    });
+    document.querySelectorAll('.preset-btn').forEach((btn) => {
+      btn.addEventListener('click', () => setModalScore(parseFloat(btn.dataset.preset)));
+    });
+
+    document.getElementById('mSave').addEventListener('click', () => {
+      if (!activeEpisodeId) return;
+      const parsed = parseScore(document.getElementById('mScoreInput').value);
+      if (parsed === null) {
+        showToast('Wpisz poprawną ocenę od 1,00 do 10,00');
+        return;
+      }
+      const quote = document.getElementById('mQuote').value.trim();
+      ratings[activeEpisodeId] = {
+        score: parsed,
+        quote,
+        updatedAt: new Date().toISOString()
+      };
+      saveRatings();
+      updateHeaderStats();
+      applyFilters(false);
+      renderRankingView();
+      renderQuotesView();
+      closeEpisodeModal();
+      showToast(`Zapisano ocenę: ${formatPL(parsed)}`);
+    });
+
+    document.getElementById('mDeleteRating').addEventListener('click', () => {
+      if (!activeEpisodeId) return;
+      delete ratings[activeEpisodeId];
+      saveRatings();
+      updateHeaderStats();
+      applyFilters(false);
+      renderRankingView();
+      renderQuotesView();
+      closeEpisodeModal();
+      showToast('Usunięto ocenę odcinka');
+    });
+
+    // Search & Filters
+    let searchTimer = null;
+    const searchInput = document.getElementById('searchInput');
+    const searchClear = document.getElementById('searchClear');
+    searchInput.addEventListener('input', () => {
+      searchClear.classList.toggle('visible', searchInput.value.length > 0);
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        state.search = searchInput.value;
+        applyFilters(true);
+      }, 150);
+    });
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      searchClear.classList.remove('visible');
+      state.search = '';
+      applyFilters(true);
+    });
+
+    document.getElementById('seasonFilter').addEventListener('change', (e) => {
+      state.season = e.target.value;
+      applyFilters(true);
+    });
+    document.getElementById('sortSelect').addEventListener('change', (e) => {
+      state.sort = e.target.value;
+      applyFilters(true);
+    });
+
+    document.querySelectorAll('[data-rated-filter]').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('[data-rated-filter]').forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        state.ratedFilter = chip.dataset.ratedFilter;
+        applyFilters(true);
+      });
+    });
+
+    const ytChip = document.getElementById('ytChip');
+    ytChip.addEventListener('click', () => {
+      if (state.ytFilter === 'all') {
+        state.ytFilter = 'available';
+        ytChip.textContent = '▶ YT Polsat: Dostępne';
+        ytChip.classList.add('active');
+      } else if (state.ytFilter === 'available') {
+        state.ytFilter = 'unavailable';
+        ytChip.textContent = '✕ YT Polsat: Brak';
+        ytChip.classList.add('active');
+      } else {
+        state.ytFilter = 'all';
+        ytChip.textContent = '▶ YT Polsat: Wszystkie';
+        ytChip.classList.remove('active');
+      }
+      applyFilters(true);
+    });
+
+    document.getElementById('loadMoreBtn').addEventListener('click', () => {
+      visibleLimit += PAGE_SIZE;
+      renderEpisodesList();
+    });
+
+    // Bottom Navigation
+    document.querySelectorAll('.nav-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const view = btn.dataset.view;
+        document.querySelectorAll('.nav-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
+        document.getElementById(`view-${view}`).classList.add('active');
+
+        if (view === 'ranking') renderRankingView();
+        if (view === 'quotes') renderQuotesView();
+        if (view === 'tools') renderSyncInfo();
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      });
+    });
+
+    // Randomizer
+    document.getElementById('randomBtn').addEventListener('click', () => {
+      const poolType = document.getElementById('randPool').value;
+      const ytOnly = document.getElementById('randYt').value === 'yt';
+
+      const pool = episodes.filter((ep) => {
+        if (ytOnly && !(ep.youtube && ep.youtube.available)) return false;
+        const r = ratings[ep.id];
+        if (poolType === 'unrated') return !r;
+        if (poolType === 'classics') return r && r.score >= 8.0;
+        return true;
+      });
+
+      const resBox = document.getElementById('randomResult');
+      if (!pool.length) {
+        resBox.innerHTML = '<div class="empty-state" style="padding:14px;">Brak odcinków spełniających kryteria losowania.</div>';
+        return;
+      }
+      const chosen = pool[Math.floor(Math.random() * pool.length)];
+      const onYt = Boolean(chosen.youtube && chosen.youtube.available);
+      resBox.innerHTML = `
+        <div class="ep-card" id="randomChosenCard" style="border-color:var(--accent);">
+          <div class="ep-badges">
+            <span class="badge">Odc. ${escapeHtml(chosen.numberLabel || chosen.id)}</span>
+            <span class="badge">${escapeHtml(chosen.seasonLabel || '')}</span>
+            ${onYt ? '<span class="badge yt">▶ YT Polsat</span>' : ''}
+          </div>
+          <h3 class="ep-title">${escapeHtml(chosen.title)}</h3>
+          <p class="ep-desc" style="-webkit-line-clamp:4;">${escapeHtml(chosen.description || 'Brak opisu.')}</p>
+        </div>
+      `;
+      document.getElementById('randomChosenCard').addEventListener('click', () => openEpisodeModal(chosen.id));
+    });
+
+    // Backup Export / Import
+    document.getElementById('exportBtn').addEventListener('click', () => {
+      const payload = {
+        app: 'Kiepskomierz',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        ratings
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `kiepskomierz-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Pobrano plik kopii zapasowej');
+    });
+
+    document.getElementById('importInput').addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        const parsed = JSON.parse(text);
+        const imported = parsed.ratings || parsed;
+        if (typeof imported !== 'object' || Array.isArray(imported)) {
+          throw new Error('Nieprawidłowy format pliku');
+        }
+        ratings = { ...ratings, ...imported };
+        saveRatings();
+        updateHeaderStats();
+        applyFilters(false);
+        renderRankingView();
+        renderQuotesView();
+        showToast(`Zaimportowano oceny (${Object.keys(imported).length})`);
+      } catch (err) {
+        showToast('Błąd importu: ' + err.message);
+      }
+      e.target.value = '';
+    });
+
+    document.getElementById('clearRatingsBtn').addEventListener('click', () => {
+      if (!confirm('Czy na pewno usunąć wszystkie Twoje zapisane oceny i cytaty z tego urządzenia?')) return;
+      ratings = {};
+      saveRatings();
+      updateHeaderStats();
+      applyFilters(false);
+      renderRankingView();
+      renderQuotesView();
+      showToast('Wyczyszczono wszystkie oceny');
+    });
+
+    document.getElementById('refreshDbBtn').addEventListener('click', () => loadDatabase(true));
+
+    // PWA Service Worker registration
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    window.addEventListener('online', updateNetworkPill);
+    window.addEventListener('offline', updateNetworkPill);
+    updateNetworkPill();
+    loadDatabase();
+  </script>
+</body>
+</html>
