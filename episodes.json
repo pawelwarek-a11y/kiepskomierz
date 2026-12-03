@@ -3,10 +3,10 @@
     "isPlaceholder": false,
     "source": "https://pl.wikipedia.org/wiki/Lista_odcinków_serialu_Świat_według_Kiepskich",
     "wikiUpdatedAt": "2026-12-03T14:36:47.352540+00:00",
-    "youtubeSyncedAt": null,
+    "youtubeSyncedAt": "2026-12-03T14:54:26.316857+00:00",
     "totalEpisodes": 598,
     "seasonsCount": 35,
-    "youtubeAvailableCount": 0,
+    "youtubeAvailableCount": 71,
     "missingDescriptionsCount": 0
   },
   "episodes": [
@@ -71,11 +71,12 @@
       "airDate": "1999-09-04",
       "description": "Paździoch próbuje pobić rekord Guinnessa w siedzeniu na kiblu. Ferdek i jego rodzina również postanawiają spróbować.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "BkDAcmeKRg8",
+        "url": "https://www.youtube.com/watch?v=BkDAcmeKRg8",
+        "videoTitle": "Rekord Guinnessa - Świat według Kiepskich - CAŁY ODCINEK (4)",
+        "publishedAt": "2026-04-11T16:00:00Z",
+        "durationSec": 1581
       }
     },
     {
@@ -122,11 +123,12 @@
       "airDate": "1999-09-25",
       "description": "Ferdek odkrywa w sobie nadnaturalne zdolności \"czarnowidzenia\" (przewidywania najgorszych wydarzeń) i leczenia bioprądami i za ich pomocą próbuje zarobić.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "sSkoaqt6cZM",
+        "url": "https://www.youtube.com/watch?v=sSkoaqt6cZM",
+        "videoTitle": "Kiepski Czarnowidz  - Świat według Kiepskich - CAŁY ODCINEK (7)",
+        "publishedAt": "2026-03-31T16:00:06Z",
+        "durationSec": 1330
       }
     },
     {
@@ -156,11 +158,12 @@
       "airDate": "1999-10-09",
       "description": "Ferdek zauważa, że Babka i Paulinka przeglądają katalogi z trumnami. Postanawia zorganizować tani pochówek dla Babki.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "JB7I0dq6cfs",
+        "url": "https://www.youtube.com/watch?v=JB7I0dq6cfs",
+        "videoTitle": "Kiepski mózg - Świat według Kiepskich - CAŁY ODCINEK (9)",
+        "publishedAt": "2026-10-30T13:00:11Z",
+        "durationSec": 1276
       }
     },
     {
@@ -207,11 +210,12 @@
       "airDate": "1999-10-30",
       "description": "Ferdek, będąc w stanie nietrzeźwości, obiecuje Marioli, że kupi jej na urodziny rolki. Musi teraz znaleźć jakiś sposób, aby to 'odkręcić'.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "3Ld_S8dJP90",
+        "url": "https://www.youtube.com/watch?v=3Ld_S8dJP90",
+        "videoTitle": "Rolki, czyli total gigant - Świat według Kiepskich - CAŁY ODCINEK (12)",
+        "publishedAt": "2026-06-01T16:00:04Z",
+        "durationSec": 1549
       }
     },
     {
@@ -224,11 +228,12 @@
       "airDate": "1999-11-06",
       "description": "Kiepscy biorą udział w Festiwalu Piosenki Radosnej Duchem i Ciałem (FPRDiC).",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "4M8TwOYdDUM",
+        "url": "https://www.youtube.com/watch?v=4M8TwOYdDUM",
+        "videoTitle": "Kiepscy dają czadu - Świat według Kiepskich - CAŁY ODCINEK (13)",
+        "publishedAt": "2026-03-16T18:00:00Z",
+        "durationSec": 1340
       }
     },
     {
@@ -241,11 +246,12 @@
       "airDate": "1999-11-13",
       "description": "Ferdek dostaje list z informacją, że jest właścicielem korytarza. Podobne listy otrzymują jego sąsiedzi.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "yAIQIs9sfi4",
+        "url": "https://www.youtube.com/watch?v=yAIQIs9sfi4",
+        "videoTitle": "Właściciele - Świat według Kiepskich - CAŁY ODCINEK (14)",
+        "publishedAt": "2026-07-18T16:00:05Z",
+        "durationSec": 1688
       }
     },
     {
@@ -258,11 +264,12 @@
       "airDate": "1999-11-20",
       "description": "Żona Edzia, Wioletta zdradza go z magistrem. Edzio z Waldkiem i Ferdkiem zakładają agencję znieważającą inteligentów.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "Low60RheaEk",
+        "url": "https://www.youtube.com/watch?v=Low60RheaEk",
+        "videoTitle": "Wal magistra - Świat według Kiepskich - CAŁY ODCINEK (15)",
+        "publishedAt": "2026-05-09T16:00:00Z",
+        "durationSec": 1556
       }
     },
     {
@@ -292,11 +299,12 @@
       "airDate": "1999-12-04",
       "description": "Ferdek zakłada własną szkołę.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "8MdguXlyoPQ",
+        "url": "https://www.youtube.com/watch?v=8MdguXlyoPQ",
+        "videoTitle": "Szkoła rzycia - Świat według Kiepskich - CAŁY ODCINEK (17)",
+        "publishedAt": "2026-09-01T16:00:02Z",
+        "durationSec": 1627
       }
     },
     {
@@ -343,11 +351,12 @@
       "airDate": "2000-01-01",
       "description": "Boczek, Walduś i Ferdek zakładają klub sportowy.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "IRrI3L-AC9M",
+        "url": "https://www.youtube.com/watch?v=IRrI3L-AC9M",
+        "videoTitle": "W betonowym kręgu - Świat według Kiepskich - CAŁY ODCINEK (20)",
+        "publishedAt": "2026-09-12T16:00:24Z",
+        "durationSec": 1623
       }
     },
     {
@@ -377,11 +386,12 @@
       "airDate": "2000-01-15",
       "description": "Do Polski wraca brat Ferdka – Stasiek Kiepski. Bracia razem zakładają biznes.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "GPBDQOPwV_w",
+        "url": "https://www.youtube.com/watch?v=GPBDQOPwV_w",
+        "videoTitle": "Chłopaki okej! - Świat według Kiepskich - CAŁY ODCINEK (22)",
+        "publishedAt": "2026-09-26T16:00:37Z",
+        "durationSec": 1511
       }
     },
     {
@@ -394,11 +404,12 @@
       "airDate": "2000-01-22",
       "description": "Ferdek z rodziną i sąsiadami zakłada własną stację radiową.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "vs9cEKCmYFg",
+        "url": "https://www.youtube.com/watch?v=vs9cEKCmYFg",
+        "videoTitle": "Spółdzielnia Radiowęzeł | Świat według Kiepskich | CAŁY ODCINEK 23",
+        "publishedAt": "2026-01-31T17:00:00Z",
+        "durationSec": 1488
       }
     },
     {
@@ -428,11 +439,12 @@
       "airDate": "2000-02-05",
       "description": "Walduś z ojcem kupują robota, który ma zamiast nich sprzątać i wyręczać Halinkę w pracy.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "rNUMF3lU9iI",
+        "url": "https://www.youtube.com/watch?v=rNUMF3lU9iI",
+        "videoTitle": "Robochłop - Świat według Kiepskich - CAŁY ODCINEK (25)",
+        "publishedAt": "2026-08-22T16:00:10Z",
+        "durationSec": 1647
       }
     },
     {
@@ -479,11 +491,12 @@
       "airDate": "2000-02-26",
       "description": "Do Wrocławia przyjeżdża rodzina Boczka. \"Tymczasowo\" zatrzymują się u Kiepskich.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "_OVxt5zjZNI",
+        "url": "https://www.youtube.com/watch?v=_OVxt5zjZNI",
+        "videoTitle": "Gość w dom - nie ma kołaczy - Świat według Kiepskich - CAŁY ODCINEK (28)",
+        "publishedAt": "2026-05-30T16:00:36Z",
+        "durationSec": 1540
       }
     },
     {
@@ -547,11 +560,12 @@
       "airDate": "2000-05-13",
       "description": "Walduś i Ferdek postanawiają otworzyć własną pizzerię.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "j0nxrnsc-_c",
+        "url": "https://www.youtube.com/watch?v=j0nxrnsc-_c",
+        "videoTitle": "Okrutna pizza - Świat według Kiepskich - CAŁY ODCINEK (32)",
+        "publishedAt": "2026-10-06T16:00:23Z",
+        "durationSec": 1309
       }
     },
     {
@@ -751,11 +765,12 @@
       "airDate": "2000-09-20",
       "description": "Ferdek postanawia kandydować na prezydenta Polski.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "juCqwvG5O1U",
+        "url": "https://www.youtube.com/watch?v=juCqwvG5O1U",
+        "videoTitle": "Kiepski prezydent - Świat według Kiepskich - CAŁY ODCINEK (44)",
+        "publishedAt": "2026-10-10T16:00:24Z",
+        "durationSec": 1858
       }
     },
     {
@@ -836,11 +851,12 @@
       "airDate": "2000-10-07",
       "description": "Mieszkańców kamienicy przy ulicy Ćwiartki 3/4 nawiedza duch kierowany przez Ferdka.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "ZxQyb6VmSxk",
+        "url": "https://www.youtube.com/watch?v=ZxQyb6VmSxk",
+        "videoTitle": "Spirytyści - Świat według Kiepskich - CAŁY ODCINEK (49)",
+        "publishedAt": "2026-10-31T17:00:14Z",
+        "durationSec": 1286
       }
     },
     {
@@ -853,11 +869,12 @@
       "airDate": "2000-10-11",
       "description": "Listonosz Edzio przynosi wezwanie do wojska.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "pLW-Zj8eAu4",
+        "url": "https://www.youtube.com/watch?v=pLW-Zj8eAu4",
+        "videoTitle": "W kamasze - Świat według Kiepskich - CAŁY ODCINEK (50)",
+        "publishedAt": "2026-08-15T16:00:09Z",
+        "durationSec": 1419
       }
     },
     {
@@ -887,11 +904,12 @@
       "airDate": "2000-10-18",
       "description": "Ferdek otwiera biuro podróży.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "8yjV70k47K4",
+        "url": "https://www.youtube.com/watch?v=8yjV70k47K4",
+        "videoTitle": "Lato w mieście - Świat według Kiepskich - CAŁY ODCINEK (52)",
+        "publishedAt": "2026-06-22T16:00:13Z",
+        "durationSec": 1948
       }
     },
     {
@@ -921,11 +939,12 @@
       "airDate": "2000-10-25",
       "description": "Ferdek traci pamięć. Halinka i Mariolka postanawiają zrobić z niego pomoc domową.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "Ac-fWXvn4jk",
+        "url": "https://www.youtube.com/watch?v=Ac-fWXvn4jk",
+        "videoTitle": "Cegła Gutenberga - Świat według Kiepskich - CAŁY ODCINEK (54)",
+        "publishedAt": "2026-06-27T16:00:32Z",
+        "durationSec": 1917
       }
     },
     {
@@ -1193,11 +1212,12 @@
       "airDate": "2000-12-27",
       "description": "Waldek przypadkiem trafia na drugą stronę lustra, do świata równoległego, gdzie Kiepscy i ich sąsiedzi to kulturalne i wykształcone rodziny.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "hmqsaFGCltQ",
+        "url": "https://www.youtube.com/watch?v=hmqsaFGCltQ",
+        "videoTitle": "Waldek w krainie czarów - Świat według Kiepskich - CAŁY ODCINEK (70)",
+        "publishedAt": "2026-06-10T16:00:23Z",
+        "durationSec": 1866
       }
     },
     {
@@ -1261,11 +1281,12 @@
       "airDate": "2001-04-27",
       "description": "Halina szuka sposobu na oduczenie Ferdka picia alkoholu.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "YREMudqGaoc",
+        "url": "https://www.youtube.com/watch?v=YREMudqGaoc",
+        "videoTitle": "Śmierć i Ferdynand - Świat według Kiepskich - CAŁY ODCINEK (74)",
+        "publishedAt": "2026-11-01T14:00:39Z",
+        "durationSec": 2227
       }
     },
     {
@@ -1278,11 +1299,12 @@
       "airDate": "2001-04-25",
       "description": "Ferdek musi własnoręcznie zdobyć pieniądze na piwo. Zakłada Agencję Reklamową.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "V2rX9Uj8o38",
+        "url": "https://www.youtube.com/watch?v=V2rX9Uj8o38",
+        "videoTitle": "Browar z kominem - Świat według Kiepskich - CAŁY ODCINEK (75)",
+        "publishedAt": "2026-07-25T16:00:23Z",
+        "durationSec": 2132
       }
     },
     {
@@ -1465,11 +1487,12 @@
       "airDate": "2001-05-04",
       "description": "Walduś postanawia zostać piosenkarzem country. Sąsiedzi i Ferdek pomagają mu w karierze.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "SpNk6ZSSKdE",
+        "url": "https://www.youtube.com/watch?v=SpNk6ZSSKdE",
+        "videoTitle": "Kantry kurde - Świat według Kiepskich - CAŁY ODCINEK (86)",
+        "publishedAt": "2026-08-01T16:00:17Z",
+        "durationSec": 1639
       }
     },
     {
@@ -1703,11 +1726,12 @@
       "airDate": "2002-03-17",
       "description": "Babka obchodzi setne urodziny.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "FbhYQr5noFE",
+        "url": "https://www.youtube.com/watch?v=FbhYQr5noFE",
+        "videoTitle": "Sto lat - Świat według Kiepskich - CAŁY ODCINEK (100)",
+        "publishedAt": "2026-05-02T16:00:00Z",
+        "durationSec": 1739
       }
     },
     {
@@ -1873,11 +1897,12 @@
       "airDate": "2002-06-09",
       "description": "Ferdek ogląda w telewizji program o milionerze, który dorobił się fortuny na praniu pieniędzy. Ferdek postanawia otworzyć własną pralnię.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "NkgBbrWNhBc",
+        "url": "https://www.youtube.com/watch?v=NkgBbrWNhBc",
+        "videoTitle": "Cappo di tutti Ferdi - Świat według Kiepskich - CAŁY ODCINEK (110)",
+        "publishedAt": "2026-07-30T16:00:21Z",
+        "durationSec": 1457
       }
     },
     {
@@ -1941,11 +1966,12 @@
       "airDate": "2002-09-06",
       "description": "Ferdek odkrywa, że w ich mieszkaniu zamieszkał Ufoludek. Zaprzyjaźniają się.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "oFtkPQ-9pss",
+        "url": "https://www.youtube.com/watch?v=oFtkPQ-9pss",
+        "videoTitle": "Jedenastka pana Ferdynanda - Świat według Kiepskich - CAŁY ODCINEK (114)",
+        "publishedAt": "2026-06-15T16:00:31Z",
+        "durationSec": 1466
       }
     },
     {
@@ -2094,11 +2120,12 @@
       "airDate": "2002-10-13",
       "description": "W Polsce grasuje Paździerzyca. Ferdek podejrzewa, że przyczyną epidemii jest Paździoch.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "8sMY6K3r7sk",
+        "url": "https://www.youtube.com/watch?v=8sMY6K3r7sk",
+        "videoTitle": "Paździerzyca - Świat według Kiepskich - CAŁY ODCINEK (123)",
+        "publishedAt": "2026-05-16T16:00:19Z",
+        "durationSec": 1369
       }
     },
     {
@@ -2213,11 +2240,12 @@
       "airDate": "2002-12-01",
       "description": "Niedziela. Ferdek z synem i sąsiadami nie potrafią się zdecydować, co zrobić.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "VDS1WfQQ5RM",
+        "url": "https://www.youtube.com/watch?v=VDS1WfQQ5RM",
+        "videoTitle": "Ta okropna niedziela - Świat według Kiepskich - CAŁY ODCINEK (130)",
+        "publishedAt": "2026-06-28T16:00:21Z",
+        "durationSec": 1623
       }
     },
     {
@@ -2281,11 +2309,12 @@
       "airDate": "2003-03-01",
       "description": "W kamienicy zapycha się toaleta. Sąsiedzi wzywają różnych fachowców, lecz żaden nie potrafi pomóc. Ferdek postanawia samemu poradzić sobie z problemem.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "2rmAoXm80Xg",
+        "url": "https://www.youtube.com/watch?v=2rmAoXm80Xg",
+        "videoTitle": "Dzień, w którym zapchał się kibel - Świat według Kiepskich - CAŁY ODCINEK (134)",
+        "publishedAt": "2026-04-25T16:00:00Z",
+        "durationSec": 1476
       }
     },
     {
@@ -2349,11 +2378,12 @@
       "airDate": "2003-03-15",
       "description": "Paździoch przechodzi załamanie nerwowe. Sąsiedzi chcą mu pomóc wyjść z depresji.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "EfeEH_9YqPg",
+        "url": "https://www.youtube.com/watch?v=EfeEH_9YqPg",
+        "videoTitle": "Tożsamość Mariana - Świat według Kiepskich - CAŁY ODCINEK (138)",
+        "publishedAt": "2026-03-14T17:00:00Z",
+        "durationSec": 1422
       }
     },
     {
@@ -2434,11 +2464,12 @@
       "airDate": "2003-04-02",
       "description": "Ferdek zauważa, że tempo życia wzrasta. Co gorsza, on nie może za nim nadążyć.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "Gm4gB1qk26Q",
+        "url": "https://www.youtube.com/watch?v=Gm4gB1qk26Q",
+        "videoTitle": "Przyspieszenie - Świat według Kiepskich - CAŁY ODCINEK (143)",
+        "publishedAt": "2026-10-03T16:00:27Z",
+        "durationSec": 1910
       }
     },
     {
@@ -2740,11 +2771,12 @@
       "airDate": "2004-04-23",
       "description": "Kiepscy i sąsiedzi narzekają na zły stan gospodarki polskiej, o który oskarżają polityka o nazwisku Balcyrewicz. Boczek, Waldek, Paździoch i Ferdek szykują manifestację.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "kMdo-t1qCCY",
+        "url": "https://www.youtube.com/watch?v=kMdo-t1qCCY",
+        "videoTitle": "Balcyrewicz musi odejść... - Świat według Kiepskich - CAŁY ODCINEK (161)",
+        "publishedAt": "2026-07-06T16:00:06Z",
+        "durationSec": 1467
       }
     },
     {
@@ -3012,11 +3044,12 @@
       "airDate": "2004-10-15",
       "description": "Ferdek odkrywa w sobie dar przepowiadania pogody.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "BkSC2NujDPw",
+        "url": "https://www.youtube.com/watch?v=BkSC2NujDPw",
+        "videoTitle": "Pogoda - Świat według Kiepskich - CAŁY ODCINEK (177)",
+        "publishedAt": "2026-04-14T16:00:00Z",
+        "durationSec": 1401
       }
     },
     {
@@ -3131,11 +3164,12 @@
       "airDate": "2004-12-03",
       "description": "Ferdek otwiera pierwszą w Europie szkołę kulturalnego spożywania alkoholu.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "2q7TaUkmsE8",
+        "url": "https://www.youtube.com/watch?v=2q7TaUkmsE8",
+        "videoTitle": "Tyrtum pyrtum - Świat według Kiepskich - CAŁY ODCINEK",
+        "publishedAt": "2026-02-14T17:00:00Z",
+        "durationSec": 1420
       }
     },
     {
@@ -3199,11 +3233,12 @@
       "airDate": "2005-03-11",
       "description": "Babka chce iść na pielgrzymkę. Niestety łamie rękę. Ferdek i Waldek postanawiają zorganizować pielgrzymkę na korytarzu.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "6G9v5WeubWg",
+        "url": "https://www.youtube.com/watch?v=6G9v5WeubWg",
+        "videoTitle": "Pielgrzymka - Świat według Kiepskich - CAŁY ODCINEK (188)",
+        "publishedAt": "2026-08-24T16:00:22Z",
+        "durationSec": 1344
       }
     },
     {
@@ -3437,11 +3472,12 @@
       "airDate": "2005-06-24",
       "description": "Edzio przynosi coraz więcej opłat, faktur i rachunków. Sąsiedzi przyznają, że listonosz ma tym lepszy humor im wyższe rachunki.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "Zn4sY3jWIKs",
+        "url": "https://www.youtube.com/watch?v=Zn4sY3jWIKs",
+        "videoTitle": "Edzio ośmiornica - Świat według Kiepskich - CAŁY ODCINEK (202)",
+        "publishedAt": "2026-04-22T16:00:00Z",
+        "durationSec": 1286
       }
     },
     {
@@ -3505,11 +3541,12 @@
       "airDate": "2006-10-04",
       "description": "Paździoch przypomina Ferdkowi, że za komuny pożyczył od niego grzałkę. Ferdek stanowczo zaprzecza.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "tD7ICf-kCqI",
+        "url": "https://www.youtube.com/watch?v=tD7ICf-kCqI",
+        "videoTitle": "Grzałka - Świat według Kiepskich - CAŁY ODCINEK (206)",
+        "publishedAt": "2026-04-18T16:00:00Z",
+        "durationSec": 1398
       }
     },
     {
@@ -3522,11 +3559,12 @@
       "airDate": "2006-10-11",
       "description": "Halina nalega, aby Ferdek zmienił styl życia na bardziej higieniczny. Ferdek protestuje.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "RKLoptYFdXk",
+        "url": "https://www.youtube.com/watch?v=RKLoptYFdXk",
+        "videoTitle": "Okaz zdrowia - Świat według Kiepskich - CAŁY ODCINEK (207)",
+        "publishedAt": "2026-05-02T12:00:00Z",
+        "durationSec": 1341
       }
     },
     {
@@ -3556,11 +3594,12 @@
       "airDate": "2006-10-25",
       "description": "Paździoch proponuje Ferdkowi wspólną libację alkoholową. Jednak z dnia na dzień termin się zmienia.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "xnQUivXoDRk",
+        "url": "https://www.youtube.com/watch?v=xnQUivXoDRk",
+        "videoTitle": "Kurakao - drink - Świat według Kiepskich - CAŁY ODCINEK (209)",
+        "publishedAt": "2026-06-13T16:00:34Z",
+        "durationSec": 1341
       }
     },
     {
@@ -3573,11 +3612,12 @@
       "airDate": "2006-11-08",
       "description": "Na korytarzu powstaje portiernia. Najpierw stanowisko obejmuje Boczek. Sąsiedzi nie są z tego zadowoleni.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "mL6ZIiggRv4",
+        "url": "https://www.youtube.com/watch?v=mL6ZIiggRv4",
+        "videoTitle": "Portier - Świat według Kiepskich - CAŁY ODCINEK (210)",
+        "publishedAt": "2026-10-17T16:00:03Z",
+        "durationSec": 1341
       }
     },
     {
@@ -3658,11 +3698,12 @@
       "airDate": "2006-11-23",
       "description": "Do Paździocha przyjeżdża jego matka. Problem w tym, że Paździoch okłamał ją, mówiąc, że jest księdzem.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "6F_brHRIXUM",
+        "url": "https://www.youtube.com/watch?v=6F_brHRIXUM",
+        "videoTitle": "Matka jest tylko jedna - Świat według Kiepskich - CAŁY ODCINEK (215)",
+        "publishedAt": "2026-05-26T16:00:03Z",
+        "durationSec": 1341
       }
     },
     {
@@ -3726,11 +3767,12 @@
       "airDate": "2006-12-07",
       "description": "Okazuje się, że Ferdek ma \"zaczadzony umysł\" z powodu palenia papierosów.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "-WZKdoiSfSY",
+        "url": "https://www.youtube.com/watch?v=-WZKdoiSfSY",
+        "videoTitle": "Zaczadzony umysł - Świat według Kiepskich - CAŁY ODCINEK (219)",
+        "publishedAt": "2026-06-06T16:00:32Z",
+        "durationSec": 1388
       }
     },
     {
@@ -3794,11 +3836,12 @@
       "airDate": "2006-12-21",
       "description": "Paździoch kupuje magiczne buty Ojca Gaudentego które przynoszą szczęście.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "YttPgOUbbhk",
+        "url": "https://www.youtube.com/watch?v=YttPgOUbbhk",
+        "videoTitle": "Sandały ojca Gaudentego - Świat według Kiepskich - CAŁY ODCINEK (223)",
+        "publishedAt": "2026-08-08T16:00:15Z",
+        "durationSec": 1340
       }
     },
     {
@@ -3913,11 +3956,12 @@
       "airDate": "2007-01-24",
       "description": "Ferdek kolejny raz dochodzi do wniosku, że Paździoch to zwykła menda.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "_j_yvKxxK1w",
+        "url": "https://www.youtube.com/watch?v=_j_yvKxxK1w",
+        "videoTitle": "Menda - Świat według Kiepskich - CAŁY ODCINEK (230)",
+        "publishedAt": "2026-03-28T17:00:00Z",
+        "durationSec": 1402
       }
     },
     {
@@ -4100,11 +4144,12 @@
       "airDate": "2007-03-07",
       "description": "Ferdek otwiera zakład fryzjerski. Strzyże tanio i nowocześnie. Paździoch robi mu konkurencję.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "lCw2M5KmY7w",
+        "url": "https://www.youtube.com/watch?v=lCw2M5KmY7w",
+        "videoTitle": "Fryzjer - Świat według Kiepskich - CAŁY ODCINEK (241)",
+        "publishedAt": "2026-04-28T16:00:00Z",
+        "durationSec": 1341
       }
     },
     {
@@ -4151,11 +4196,12 @@
       "airDate": "2007-03-21",
       "description": "Rodzina i sąsiedzi próbują uświadomić Ferdkowi, że zmarnował życie siedząc na fotelu przed telewizorem. Później Boczek i Paździoch otwierają Kebab Bar.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "H1vg5_IAPI0",
+        "url": "https://www.youtube.com/watch?v=H1vg5_IAPI0",
+        "videoTitle": "Jak ten czas leci - Świat według Kiepskich - CAŁY ODCINEK (244)",
+        "publishedAt": "2026-05-20T16:00:16Z",
+        "durationSec": 1341
       }
     },
     {
@@ -4185,11 +4231,12 @@
       "airDate": "2007-03-28",
       "description": "Paździoch oświadcza, że widział Ferdka w stanie nietrzeźwym śpiewającego nieodpowiednią piosenkę o prezydencie Polski.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "2wfwvnOvqi4",
+        "url": "https://www.youtube.com/watch?v=2wfwvnOvqi4",
+        "videoTitle": "Zakazane piosenki - Świat według Kiepskich - CAŁY ODCINEK (246)",
+        "publishedAt": "2026-08-29T16:00:37Z",
+        "durationSec": 1340
       }
     },
     {
@@ -4202,11 +4249,12 @@
       "airDate": "2007-03-28",
       "description": "Boczek niszczy model samolotu Paździocha, czym naraża go na uszczerbek na zdrowiu.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "n8zQ-_9n8WI",
+        "url": "https://www.youtube.com/watch?v=n8zQ-_9n8WI",
+        "videoTitle": "Niszczyciel - Świat według Kiepskich - CAŁY ODCINEK (247)",
+        "publishedAt": "2026-05-23T16:00:38Z",
+        "durationSec": 1341
       }
     },
     {
@@ -4287,11 +4335,12 @@
       "airDate": "2007-04-18",
       "description": "Paździoch kandyduje na radnego do Samorządu. Wszyscy na niego głosują. Jedynie Ferdek go nie popiera.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "kDELi-mhCSc",
+        "url": "https://www.youtube.com/watch?v=kDELi-mhCSc",
+        "videoTitle": "Radny | Świat według Kiepskich | CAŁY ODCINEK 252",
+        "publishedAt": "2026-02-01T11:00:00Z",
+        "durationSec": 1320
       }
     },
     {
@@ -4372,11 +4421,12 @@
       "airDate": "2007-05-02",
       "description": "Paździoch odkrywa w piwnicy szafę z pustymi butelkami. Okazuje się, że należą one do Ferdka.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "elKUHHBEg4c",
+        "url": "https://www.youtube.com/watch?v=elKUHHBEg4c",
+        "videoTitle": "Puste butle - Świat według Kiepskich - CAŁY ODCINEK (257)",
+        "publishedAt": "2026-03-21T17:00:00Z",
+        "durationSec": 1340
       }
     },
     {
@@ -4542,11 +4592,12 @@
       "airDate": "2007-10-10",
       "description": "Ferdek traci dwa górne kły. Halina nalega, aby poszedł do dentysty.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "CKEMf1LJRAo",
+        "url": "https://www.youtube.com/watch?v=CKEMf1LJRAo",
+        "videoTitle": "Uśmiech zębiczny - Świat według Kiepskich - CAŁY ODCINEK (267)",
+        "publishedAt": "2026-09-05T16:00:01Z",
+        "durationSec": 1340
       }
     },
     {
@@ -4593,11 +4644,12 @@
       "airDate": "2007-10-31",
       "description": "W związku ze spadkiem bezrobocia w Polsce, Ferdek zostaje zasypany ofertami pracy.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "7FPbcWRy5Jw",
+        "url": "https://www.youtube.com/watch?v=7FPbcWRy5Jw",
+        "videoTitle": "Kocham biurokrację - Świat według Kiepskich - CAŁY ODCINEK",
+        "publishedAt": "2026-02-28T17:00:00Z",
+        "durationSec": 1305
       }
     },
     {
@@ -4610,11 +4662,12 @@
       "airDate": "2007-11-07",
       "description": "Arnold Boczek w tajemniczych okolicznościach wchodzi w posiadanie legendarnej \"flaszki niedopitki\".",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "Io_OCKvwwmQ",
+        "url": "https://www.youtube.com/watch?v=Io_OCKvwwmQ",
+        "videoTitle": "Flaszka niedopitka - Świat według Kiepskich - CAŁY ODCINEK - 271",
+        "publishedAt": "2026-03-07T17:00:00Z",
+        "durationSec": 1318
       }
     },
     {
@@ -4916,11 +4969,12 @@
       "airDate": "2008-05-14",
       "description": "Ferdek i Paździoch działają niczym naczynia połączone.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "4lXJYgRfdu8",
+        "url": "https://www.youtube.com/watch?v=4lXJYgRfdu8",
+        "videoTitle": "Naczynia połączone - Świat według Kiepskich - CAŁY ODCINEK (289)",
+        "publishedAt": "2026-07-11T16:00:08Z",
+        "durationSec": 1341
       }
     },
     {
@@ -5086,11 +5140,12 @@
       "airDate": "2008-11-12",
       "description": "Boczek cierpi z powodu bolesnego odcisku na stopie. Ferdek zaczyna go leczyć domowymi sposobami.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "FLoywJEt5r0",
+        "url": "https://www.youtube.com/watch?v=FLoywJEt5r0",
+        "videoTitle": "Bolak - Świat według Kiepskich - CAŁY ODCINEK (299)",
+        "publishedAt": "2026-07-04T16:00:37Z",
+        "durationSec": 1341
       }
     },
     {
@@ -5188,11 +5243,12 @@
       "airDate": "2008-12-17",
       "description": "Ferdek, po wielu latach bezrobocia wraz z Boczkiem zatrudnia się w firmie Kablociąg, co całkowicie zmienia ich życie.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "DpN0XkM8oqU",
+        "url": "https://www.youtube.com/watch?v=DpN0XkM8oqU",
+        "videoTitle": "Krótki dzień pracy - Świat według Kiepskich - CAŁY ODCINEK (305)",
+        "publishedAt": "2026-08-04T16:00:12Z",
+        "durationSec": 1341
       }
     },
     {
@@ -5290,11 +5346,12 @@
       "airDate": "2009-09-23",
       "description": "Ferdek zmuszony jest towarzyszyć żonie podczas lekcji tańca.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "jw78obxPnso",
+        "url": "https://www.youtube.com/watch?v=jw78obxPnso",
+        "videoTitle": "Kochaj albo tańcz - Świat według Kiepskich - CAŁY ODCINEK (311)",
+        "publishedAt": "2026-05-10T15:00:00Z",
+        "durationSec": 1345
       }
     },
     {
@@ -5341,11 +5398,12 @@
       "airDate": "2009-10-21",
       "description": "Ferdek z Paździochem jadą na dziewczyny.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "ksxnJ5UWpQg",
+        "url": "https://www.youtube.com/watch?v=ksxnJ5UWpQg",
+        "videoTitle": "Skok w bok - Świat według Kiepskich - CAŁY ODCINEK (314)",
+        "publishedAt": "2026-08-13T16:00:10Z",
+        "durationSec": 1341
       }
     },
     {
@@ -5409,11 +5467,12 @@
       "airDate": "2009-11-25",
       "description": "Halina dowiaduje się, że na Ferdka spadła klątwa bezrobocia, która została rzucona w starożytnym Egipcie.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "FWNTJqy3kww",
+        "url": "https://www.youtube.com/watch?v=FWNTJqy3kww",
+        "videoTitle": "Syn Nilu - Świat według Kiepskich - CAŁY ODCINEK (318)",
+        "publishedAt": "2026-07-13T16:00:27Z",
+        "durationSec": 1341
       }
     },
     {
@@ -5868,11 +5927,12 @@
       "airDate": "2010-10-27",
       "description": "Halinka po przeczytaniu artykułu w gazecie stwierdza, że Paździochowie mogą być wampirami. Podejmuje prywatne śledztwo w tej sprawie, za wszelką cenę chce to udowodnić.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "H262FIKjFYg",
+        "url": "https://www.youtube.com/watch?v=H262FIKjFYg",
+        "videoTitle": "Wampiry są wśród nas - Świat według Kiepskich - CAŁY ODCINEK (345)",
+        "publishedAt": "2026-11-07T17:00:04Z",
+        "durationSec": 1341
       }
     },
     {
@@ -6072,11 +6132,12 @@
       "airDate": "2011-03-30",
       "description": "Na korytarzu pojawia się automat do gier hazardowych. Arnold Boczek wygrywa w nim coraz to większe pieniądze.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "83mwU5eFEls",
+        "url": "https://www.youtube.com/watch?v=83mwU5eFEls",
+        "videoTitle": "Trzy ananasy - Świat według Kiepskich - CAŁY ODCINEK (357)",
+        "publishedAt": "2026-07-23T16:00:21Z",
+        "durationSec": 1341
       }
     },
     {
@@ -6123,11 +6184,12 @@
       "airDate": "2011-04-20",
       "description": "Halina postanawia pobudzić męża do działania poprzez tajemnicze środki chemiczne.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "FkzmOoe91yU",
+        "url": "https://www.youtube.com/watch?v=FkzmOoe91yU",
+        "videoTitle": "Jajko pokoju - Świat według Kiepskich - WIELKANOCNY ODCINEK (360)",
+        "publishedAt": "2026-04-04T16:00:06Z",
+        "durationSec": 1340
       }
     },
     {
@@ -6718,11 +6780,12 @@
       "airDate": "2012-09-19",
       "description": "Okazuje się, że każdy na osiedlu ma jakieś marzenie, którego nie może spełnić.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "w48y48TGaWc",
+        "url": "https://www.youtube.com/watch?v=w48y48TGaWc",
+        "videoTitle": "Marzyciele - Świat według Kiepskich - CAŁY ODCINEK (395)",
+        "publishedAt": "2026-10-24T16:00:18Z",
+        "durationSec": 1336
       }
     },
     {
@@ -7143,11 +7206,12 @@
       "airDate": "2013-09-11",
       "description": "Ferdek zostaje grabarzem.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "7u1bJ4gBLiI",
+        "url": "https://www.youtube.com/watch?v=7u1bJ4gBLiI",
+        "videoTitle": "Pograbek - Świat według Kiepskich - CAŁY ODCINEK (420)",
+        "publishedAt": "2026-11-02T17:00:29Z",
+        "durationSec": 1335
       }
     },
     {
@@ -7177,11 +7241,12 @@
       "airDate": "2013-09-25",
       "description": "Arnold Boczek zdaje maturę.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "bbApTU_tcLk",
+        "url": "https://www.youtube.com/watch?v=bbApTU_tcLk",
+        "videoTitle": "Mała matura - Świat według Kiepskich - CAŁY ODCINEK (422)",
+        "publishedAt": "2026-05-13T16:00:34Z",
+        "durationSec": 1341
       }
     },
     {
@@ -8129,11 +8194,12 @@
       "airDate": "2015-11-04",
       "description": "Wskutek ekstremalnych zmian klimatycznych mieszkańcy Wrocławia doznają długotrwałej suszy i upału. Gdy postanawiają pomodlić się w kościele o deszcz, dochodzi do potopu.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "Wwr_i2v4XR0",
+        "url": "https://www.youtube.com/watch?v=Wwr_i2v4XR0",
+        "videoTitle": "Tajfun - Świat według Kiepskich - CAŁY ODCINEK (478)",
+        "publishedAt": "2026-06-29T16:00:05Z",
+        "durationSec": 1341
       }
     },
     {
@@ -8384,11 +8450,12 @@
       "airDate": "2016-09-07",
       "description": "Kiepscy mają za zadanie ugościć w mieszkaniu Zbigniewa Wodeckiego.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "TYi8KeGdJeg",
+        "url": "https://www.youtube.com/watch?v=TYi8KeGdJeg",
+        "videoTitle": "Zbigniew Wodecki - Świat według Kiepskich - CAŁY ODCINEK (493)",
+        "publishedAt": "2026-05-06T16:00:00Z",
+        "durationSec": 1345
       }
     },
     {
@@ -8503,11 +8570,12 @@
       "airDate": "2016-10-26",
       "description": "Ferdek postanawia zmusić rodzinę do uroczystego celebrowania Dnia Ojca.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "NIeSPYjR7q0",
+        "url": "https://www.youtube.com/watch?v=NIeSPYjR7q0",
+        "videoTitle": "Dzień ojca - Świat według Kiepskich - CAŁY ODCINEK (500)",
+        "publishedAt": "2026-06-23T16:00:37Z",
+        "durationSec": 1341
       }
     },
     {
@@ -9166,11 +9234,12 @@
       "airDate": "2018-11-14",
       "description": "Halina wpada w nałóg kupowania ubrań w sklepach z odzieżą używaną. Odkrywa, że kupowanie a następnie sprzedawanie markowych ciuchów może stać się dobrym sposobem na zarobek.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "A9hOjip1QTI",
+        "url": "https://www.youtube.com/watch?v=A9hOjip1QTI",
+        "videoTitle": "Paco Rabaco - Świat według Kiepskich - CAŁY ODCINEK (539)",
+        "publishedAt": "2026-11-14T17:00:33Z",
+        "durationSec": 1339
       }
     },
     {
@@ -9914,11 +9983,12 @@
       "airDate": "2022-10-12",
       "description": "Ferdek dowiaduje się o mającej nastąpić inwazji kosmitów powiązanych z żołnierzami SS i postanawia jej zapobiec.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "WTSOYJTwMLw",
+        "url": "https://www.youtube.com/watch?v=WTSOYJTwMLw",
+        "videoTitle": "Tajemnica Arnolda Boczka - Świat według Kiepskich - CAŁY ODCINEK (583)",
+        "publishedAt": "2026-11-21T17:00:11Z",
+        "durationSec": 1341
       }
     },
     {
@@ -10016,11 +10086,12 @@
       "airDate": "1999-12-31",
       "description": "Ferdek organizuje bal sylwestrowy w swoim mieszkaniu. Zjawiają się na nim Krzysztof Krawczyk, a także bohaterowie seriali Miodowe lata (Karol Krawczyk i Tadeusz Norek) oraz Graczykowie (Jadwiga i Wiesław Graczykowie).",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "6CUu02pZHq8",
+        "url": "https://www.youtube.com/watch?v=6CUu02pZHq8",
+        "videoTitle": "Wielki bal l Świat według Kiepskich l ODCINEK SPECJALNY",
+        "publishedAt": "2026-02-07T17:00:00Z",
+        "durationSec": 2615
       }
     },
     {
