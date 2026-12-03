@@ -2,20 +2,20 @@
   "meta": {
     "isPlaceholder": false,
     "source": "https://pl.wikipedia.org/wiki/Lista_odcinków_serialu_Świat_według_Kiepskich",
-    "wikiUpdatedAt": "2026-12-03T14:36:47.352540+00:00",
+    "wikiUpdatedAt": "2026-12-03T15:30:09.360489+00:00",
     "youtubeSyncedAt": "2026-12-03T15:16:46.776693+00:00",
     "totalEpisodes": 598,
     "seasonsCount": 35,
-    "youtubeAvailableCount": 71,
+    "youtubeAvailableCount": 72,
     "missingDescriptionsCount": 0
   },
   "episodes": [
     {
-      "id": "S1",
-      "number": null,
+      "id": "1",
+      "number": 1,
       "numberLabel": "1",
-      "season": 0,
-      "seasonLabel": "Odcinki pilotażowe (wiosna 1999)",
+      "season": 1,
+      "seasonLabel": "Sezon 1",
       "title": "Umarł odbiornik, niech żyje odbiornik!",
       "airDate": "1999-03-16",
       "description": "Pewnego dnia Babka psuje telewizor. Ferdek broniąc domu przed złodziejem chce zarobić na nowy telewizor przez sekstelefon.",
@@ -28,11 +28,11 @@
       }
     },
     {
-      "id": "S2",
-      "number": null,
+      "id": "2",
+      "number": 2,
       "numberLabel": "2",
-      "season": 0,
-      "seasonLabel": "Odcinki pilotażowe (wiosna 1999)",
+      "season": 1,
+      "seasonLabel": "Sezon 1",
       "title": "Wiara czyni cuda",
       "airDate": "1999-03-23",
       "description": "Na ścianie u Kiepskich i Paździochów ukazuje się Matka Boska.",
@@ -45,11 +45,11 @@
       }
     },
     {
-      "id": "S3",
-      "number": null,
+      "id": "3",
+      "number": 3,
       "numberLabel": "3",
-      "season": 0,
-      "seasonLabel": "Odcinki pilotażowe (wiosna 1999)",
+      "season": 1,
+      "seasonLabel": "Sezon 1",
       "title": "Kiepscy - zboczeńcy",
       "airDate": "1999-03-30",
       "description": "Edzio rozpuszcza plotkę o zboczeńcu, grasującym w bloku przy ulicy Ćwiartki.",
@@ -10077,9 +10077,9 @@
       }
     },
     {
-      "id": "S4",
+      "id": "S1",
       "number": null,
-      "numberLabel": "S4",
+      "numberLabel": "S1",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "Wielki bal",
@@ -10095,7 +10095,7 @@
       }
     },
     {
-      "id": "S5",
+      "id": "S2",
       "number": null,
       "numberLabel": "589",
       "season": 0,
@@ -10112,9 +10112,9 @@
       }
     },
     {
-      "id": "S6",
+      "id": "S3",
       "number": null,
-      "numberLabel": "S6",
+      "numberLabel": "S3",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "Jak realizowano serial „Świat według Kiepskich”",
@@ -10129,26 +10129,27 @@
       }
     },
     {
-      "id": "S7",
+      "id": "S4",
       "number": null,
-      "numberLabel": "S7",
+      "numberLabel": "S4",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "To jest właśnie Kiepskich świat",
       "airDate": "2000-04-24",
       "description": "Kulisy produkcji serialu.",
       "youtube": {
-        "available": false,
-        "videoId": null,
-        "url": null,
-        "videoTitle": null,
-        "publishedAt": null
+        "available": true,
+        "videoId": "6CUu02pZHq8",
+        "url": "https://www.youtube.com/watch?v=6CUu02pZHq8",
+        "videoTitle": "Wielki bal l Świat według Kiepskich l ODCINEK SPECJALNY",
+        "publishedAt": "2026-02-06T12:53:59Z",
+        "durationSec": 2615
       }
     },
     {
-      "id": "S8",
+      "id": "S5",
       "number": null,
-      "numberLabel": "S8",
+      "numberLabel": "S5",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "W świetle „Kiepskich”",
@@ -10163,9 +10164,9 @@
       }
     },
     {
-      "id": "S9",
+      "id": "S6",
       "number": null,
-      "numberLabel": "S9",
+      "numberLabel": "S6",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "Bohaterowie",
@@ -10180,9 +10181,9 @@
       }
     },
     {
-      "id": "S10",
+      "id": "S7",
       "number": null,
-      "numberLabel": "S10",
+      "numberLabel": "S7",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "Efekty specjalne",
@@ -10197,9 +10198,9 @@
       }
     },
     {
-      "id": "S11",
+      "id": "S8",
       "number": null,
-      "numberLabel": "S11",
+      "numberLabel": "S8",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "Kulisy serialu „Świat według Kiepskich” – 15 lat minęło",
@@ -10214,9 +10215,9 @@
       }
     },
     {
-      "id": "S12",
+      "id": "S9",
       "number": null,
-      "numberLabel": "S12",
+      "numberLabel": "S9",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "500+ z rodziną Kiepskich",
@@ -10231,9 +10232,9 @@
       }
     },
     {
-      "id": "S13",
+      "id": "S10",
       "number": null,
-      "numberLabel": "S13",
+      "numberLabel": "S10",
       "season": 0,
       "seasonLabel": "Fabularne odcinki specjalne",
       "title": "20 lat serialu „Świat według Kiepskich” – kulisy",
