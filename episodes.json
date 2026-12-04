@@ -3,10 +3,10 @@
     "isPlaceholder": false,
     "source": "https://pl.wikipedia.org/wiki/Lista_odcinków_serialu_Świat_według_Kiepskich",
     "wikiUpdatedAt": "2026-12-03T15:30:09.360489+00:00",
-    "youtubeSyncedAt": "2026-12-03T15:16:46.776693+00:00",
+    "youtubeSyncedAt": "2026-12-04T08:19:44.956366+00:00",
     "totalEpisodes": 598,
     "seasonsCount": 35,
-    "youtubeAvailableCount": 72,
+    "youtubeAvailableCount": 71,
     "missingDescriptionsCount": 0
   },
   "episodes": [
@@ -10138,12 +10138,11 @@
       "airDate": "2000-04-24",
       "description": "Kulisy produkcji serialu.",
       "youtube": {
-        "available": true,
-        "videoId": "6CUu02pZHq8",
-        "url": "https://www.youtube.com/watch?v=6CUu02pZHq8",
-        "videoTitle": "Wielki bal l Świat według Kiepskich l ODCINEK SPECJALNY",
-        "publishedAt": "2026-02-06T12:53:59Z",
-        "durationSec": 2615
+        "available": false,
+        "videoId": null,
+        "url": null,
+        "videoTitle": null,
+        "publishedAt": null
       }
     },
     {
